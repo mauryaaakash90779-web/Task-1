@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    padding-left: 20px;
+    background-color: rgb(166, 198, 226);
+    min-height: 100vh;
+    max-width: 100vh;
+    border: 10px solid rgb(32, 2, 75);
+
+}
+.content{
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+
+}
+.name h1{
+    margin-left: 5px;
+    font-weight: bold;
+    font-size: 50px;
+    color: rgb(32, 30, 30);
+}
+.name p{
+    font-size: 20px;
+    text-align: end;
+    font-weight: bold;
+}
+.image , img{
+    height: 200px;
+    width: 170px;
+    ;
+   
+}
+.image{
+    margin-top: 5px;
+    border-radius: 50px;
+    overflow: hidden;
+}
+.all{
+    padding-left: px;
+    margin-top: 20px;
+}
+.name{
+    margin-top: 150px;
+    margin-right: 120px;
+}
+
+.biography{
+    margin-top: 50px;
+    margin-left: 150px;
+}
+.biography h3{
+    font-size: 30px;
+}
+.biography b{
+    font-size: 15px;
+}
+.biography ul{
+    margin-top: 10px;
+}
+.skills{
+    margin-left: 20px;
+}
+
